@@ -1,6 +1,9 @@
 {
   "tracks": [
     {
+      "slug": "meet-gunnar"
+    },
+    {
       "slug": "keflavik"
     },
     {
@@ -140,6 +143,30 @@
     },
     {
       "slug": "iceland-climate"
+    },
+    {
+      "slug": "iceland-wildlife"
+    },
+    {
+      "slug": "icelandic-horses"
+    },
+    {
+      "slug": "icelandic-wool-sweaters"
+    },
+    {
+      "slug": "highland-super-jeeps"
+    },
+    {
+      "slug": "northern-lights"
+    },
+    {
+      "slug": "iceland-financial-crisis-2008"
+    },
+    {
+      "slug": "iceland-new-years-eve"
+    },
+    {
+      "slug": "icelandic-music"
     }
   ]
 }
