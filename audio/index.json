@@ -1,22 +1,145 @@
 {
   "tracks": [
     {
+      "slug": "keflavik"
+    },
+    {
       "slug": "recent-volcanoes"
     },
     {
       "slug": "blue-lagoon"
     },
     {
+      "slug": "hveragerdi"
+    },
+    {
+      "slug": "selfoss"
+    },
+    {
+      "slug": "hella"
+    },
+    {
+      "slug": "hvolsvollur"
+    },
+    {
+      "slug": "seljalandsfoss"
+    },
+    {
+      "slug": "skogar"
+    },
+    {
       "slug": "skogafoss"
+    },
+    {
+      "slug": "dyrholaey"
+    },
+    {
+      "slug": "reynisfjara"
+    },
+    {
+      "slug": "vik"
+    },
+    {
+      "slug": "vik-church"
+    },
+    {
+      "slug": "laufskalavarda"
+    },
+    {
+      "slug": "hrifunes"
+    },
+    {
+      "slug": "eldhraun-lava-field"
+    },
+    {
+      "slug": "kirkjubaejarklaustur"
+    },
+    {
+      "slug": "diamond-beach"
     },
     {
       "slug": "jokulsarlon-glacier-lagoon"
     },
     {
+      "slug": "fjallsarlon"
+    },
+    {
+      "slug": "hof"
+    },
+    {
+      "slug": "hofskirkja"
+    },
+    {
+      "slug": "skaftafell"
+    },
+    {
+      "slug": "skeidara-bridge-monument"
+    },
+    {
+      "slug": "fossalar"
+    },
+    {
+      "slug": "foss-a-sidu"
+    },
+    {
+      "slug": "dverghamrar"
+    },
+    {
+      "slug": "stjornarfoss"
+    },
+    {
+      "slug": "fjadrargljufur"
+    },
+    {
       "slug": "gullfoss"
     },
     {
+      "slug": "geysir-and-strokkur"
+    },
+    {
+      "slug": "reykholt"
+    },
+    {
+      "slug": "fridheimar"
+    },
+    {
+      "slug": "laugarvatn"
+    },
+    {
       "slug": "thingvellir-national-park"
+    },
+    {
+      "slug": "reykjavik"
+    },
+    {
+      "slug": "hallgrimskirkja"
+    },
+    {
+      "slug": "harpa-concert-hall"
+    },
+    {
+      "slug": "messinn"
+    },
+    {
+      "slug": "thrasi-s-treasure-at-skogafoss"
+    },
+    {
+      "slug": "the-trolls-of-reynisdrangar"
+    },
+    {
+      "slug": "the-fire-sermon-of-1783"
+    },
+    {
+      "slug": "the-hidden-people-and-dwarf-rocks"
+    },
+    {
+      "slug": "the-13-yule-lads-and-gr-la"
+    },
+    {
+      "slug": "iceland-overview"
+    },
+    {
+      "slug": "iceland-climate"
     }
   ]
 }
