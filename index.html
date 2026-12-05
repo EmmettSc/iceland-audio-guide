@@ -1,6 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#103a46"><meta name="description" content="Personal offline-friendly audio tour of southern Iceland"><title>Iceland Audio Guide</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon-192.png"><style>
 :root{color-scheme:light dark;--bg:#eaf1f1;--paper:#fff;--ink:#17343e;--muted:#506873;--line:#ccdcdc;--accent:#096b70;--soft:#e1f0ee;--hero:#103a46;--hero2:#147579;--warn:#8b4f2c} @media(prefers-color-scheme:dark){:root{--bg:#0e1c24;--paper:#172c36;--ink:#edf5f4;--muted:#b2c8cd;--line:#38505a;--accent:#8cdbd0;--soft:#203d43;--hero:#163c47;--hero2:#245f62;--warn:#f0b68f}} *{box-sizing:border-box} body{margin:0;font:16px/1.6 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink)}a{color:var(--accent)}button,select,input{font:inherit;color:inherit}button,a,select,input{touch-action:manipulation} button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f3b05a;outline-offset:3px} .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px max(12px,env(safe-area-inset-left));background:var(--hero);color:#fff;box-shadow:0 2px 8px #0002}.bar a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 8px}.bar button{background:#ffffff17;border:1px solid #ffffff50;border-radius:10px;color:white;min-height:44px;padding:7px 10px;font-size:12px}.brand{letter-spacing:.06em;font-size:12px;font-weight:750}.wrap{max-width:850px;margin:auto;padding:18px 15px 70px}.hero{background:linear-gradient(125deg,var(--hero),var(--hero2));color:white;padding:25px 25px 28px;border-radius:18px;overflow:hidden}.hero small{font-size:11px;letter-spacing:.14em;color:#cbebea;font-weight:800}.hero h1{font-family:Georgia,serif;font-size:clamp(33px,7vw,56px);font-weight:400;line-height:1.06;margin:9px 0 15px}.hero p{margin:0;color:#e0f1f1}.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.muted,small{color:var(--muted)}.hero small{color:#cbebea}h2{font-size:20px;margin:20px 0 7px}h3{font-size:16px;margin:8px 0}.section-title{display:flex;align-items:baseline;justify-content:space-between;gap:8px}.section-title small{font-size:12px}.entry{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:13px;margin:7px 0;text-decoration:none;color:var(--ink)}.entry .num{font-size:12px;font-weight:800;color:var(--accent);min-width:22px}.entry strong{display:block;line-height:1.35}.entry .desc{display:block;font-size:13px;color:var(--muted);line-height:1.35;margin-top:3px}.entry .tag{display:block;color:var(--accent);font-size:10px;letter-spacing:.05em;text-transform:uppercase;font-weight:750;margin-bottom:3px}.entry .info{flex:1;min-width:0}.entry .status{font-size:11px;white-space:nowrap;color:var(--muted)}.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--soft);border:1px solid var(--line);border-radius:10px;min-height:46px;padding:9px 14px;text-decoration:none;color:var(--ink);font-weight:650;line-height:1.25}.primary{background:var(--hero);color:white;border-color:var(--hero)}input[type=search]{background:var(--paper);border:1px solid var(--line);border-radius:10px;width:100%;padding:13px;margin:14px 0 0} .article h1{font:400 clamp(32px,7vw,46px)/1.1 Georgia,serif;margin:12px 0}.eyebrow{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:800}.deck{font-size:17px;color:var(--muted);margin:8px 0 14px}.article .body p{margin:0 0 16px}.note{border-left:3px solid var(--accent);padding:11px 13px;background:var(--soft);margin:15px 0;border-radius:0 8px 8px 0;font-size:14px}.note.caution{border-color:var(--warn)}.note strong{display:block;margin-bottom:5px}.player{border:1px solid var(--line);border-radius:14px;padding:15px;background:var(--soft);margin:14px 0}.player audio{width:100%;height:54px;margin:8px 0} .player label{font-size:13px}.player select{background:var(--paper);border:1px solid var(--line);padding:8px;border-radius:8px}.player p{margin:6px 0}.player .state{font-size:13px;color:var(--muted)}details{margin:12px 0}summary{font-weight:700;cursor:pointer;padding:8px 0} .transcript{white-space:pre-wrap;font-size:15px;line-height:1.65}.nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}.nav .btn{font-size:13px;text-align:center}.footer{font-size:12px;color:var(--muted);margin-top:26px}.footer a{margin-right:9px}.hidden{display:none!important} .notice{font-size:13px;min-height:20px;color:var(--muted)}@media(min-width:650px){.wrap{padding:26px 24px 70px}.entries{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.panel{padding:23px}}@media print{@page{size:letter;margin:.6in}.bar,.player,.nav,.controls,.footer,.btn{display:none!important}body{background:white;color:black}.wrap{padding:0}.panel{border:0;padding:0}.entry{break-inside:avoid}details{display:none}}
 .route-card h2{margin:0 0 9px}
+.route-maps{margin:0 0 12px 16px}
+.route-maps h3{margin:0 0 5px;color:var(--muted);font-size:13px}
+.route-maps .btn{justify-content:space-between;gap:8px;text-align:left;font-size:13px}
 .route-day{margin:0;border-top:1px solid var(--line)}
 .route-day summary{padding:10px 4px;color:var(--ink)}
 .route-day summary::marker{color:var(--accent)}
@@ -36,6 +39,27 @@ const ROUTE_SUMMARIES = {
   mon: 'East to the glacier lagoons, with optional stops westbound',
   tue: 'Golden Circle → Reykjavík → Keflavík',
 };
+const ROUTE_DIRECTIONS = {
+  sat: [
+    ['Keflavík to Blue Lagoon', 'Keflavík, Iceland', 'Blue Lagoon Iceland Visitor Parking'],
+  ],
+  sun: [
+    ['Keflavík to Vík via the South Coast', 'Keflavík, Iceland', 'Vík, Iceland',
+      'Seljalandsfoss, Iceland', 'Skógafoss, Iceland', 'Reynisfjara Beach, Iceland'],
+  ],
+  mon: [
+    ['Eastbound via Diamond Beach', 'Hrífunes, Iceland', 'Jökulsárlón Glacier Lagoon, Iceland',
+      'Diamond Beach, Iceland'],
+    ['Westbound with optional stops', 'Jökulsárlón Glacier Lagoon, Iceland', 'Hrífunes, Iceland',
+      'Fjallsárlón Glacier Lagoon, Iceland', 'Skaftafell Visitor Centre, Iceland'],
+  ],
+  tue: [
+    ['Morning · Gullfoss to Friðheimar', 'Gullfoss, Iceland', 'Friðheimar, Iceland',
+      'Geysir Geothermal Area, Iceland'],
+    ['Afternoon · Friðheimar to Keflavík', 'Friðheimar, Iceland', 'Keflavík, Iceland',
+      'Þingvellir National Park, Iceland', 'Messinn, Reykjavík, Iceland'],
+  ],
+};
 const ROUTE_STOP_LABELS = [
   [/^Optional/, 'Optional'],
   [/conditional/, 'Conditional'],
@@ -52,6 +76,19 @@ function routeStops(stops) {
   }).join('')}</ol>`;
 }
 
+
+function routeDirections(day) {
+  return `<div class="route-maps">
+    <h3>Google Maps directions</h3>
+    <div class="row">${ROUTE_DIRECTIONS[day].map(([label, origin, destination, ...waypoints]) => {
+      const params = new URLSearchParams({ api: '1', travelmode: 'driving', origin, destination });
+      if (waypoints.length) params.set('waypoints', waypoints.join('|'));
+      const url = `https://www.google.com/maps/dir/?${params}`;
+      return `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} <span aria-hidden="true">↗</span></a>`;
+    }).join('')}</div>
+  </div>`;
+}
+
 function routeCard() {
   const days = GROUPS.filter(([day]) => day in ROUTE_SUMMARIES);
   return `<section class="panel route-card" id="route-card" aria-labelledby="route-title">
@@ -66,6 +103,7 @@ function routeCard() {
          <h3 class="route-leg">Westbound options</h3>${routeStops(stops.slice(returnStart))}`;
       return `<details class="route-day" name="route-days" data-day="${day}"${openRouteDay === day ? ' open' : ''}>
         <summary>${esc(title)}<small>${esc(date)} · ${esc(ROUTE_SUMMARIES[day])}</small></summary>
+        ${routeDirections(day)}
         ${list}
       </details>`;
     }).join('')}
