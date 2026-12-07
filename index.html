@@ -141,7 +141,49 @@ async function setupPlayer(e,token,autoplay){const a=el('audio');if(!a)return;el
  }
  a.onended=()=>{if(autoNext&&next)navigate(next)};
  try{let r=await getAudio(e);let b=await r.blob();if(token!==generation)return;audioURL=URL.createObjectURL(b);a.src=audioURL;a.playbackRate=playbackRate;el('audioState').textContent=offlineTracks.has(e.slug)?'Available offline.':'Ready to play. Save offline before driving.';if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:e.name,artist:'Iceland Audio Guide',album:group(e)[1],artwork:[{src:scopeURL('icons/icon-512.png'),sizes:'512x512',type:'image/png'}]});for(const [k,fn] of [['play',()=>a.play().catch(()=>{})],['pause',()=>a.pause()],['previoustrack',()=>navigate(prev)],['nexttrack',()=>navigate(next)],['seekto',d=>{if(d.seekTime!==undefined)a.currentTime=d.seekTime}]])try{navigator.mediaSession.setActionHandler(k,fn)}catch{}}if(autoplay)a.play().catch(()=>{if(token===generation)el('audioState').textContent='Tap play to continue; automatic playback was blocked.'})}catch(err){if(token===generation)el('audioState').textContent=err.message}}
-function render(){clearAudio();const token=++generation,e=current(),autoplay=requestedAutoplay;requestedAutoplay=false;el('main').innerHTML=e?article(e):home();window.scrollTo(0,0);if(e){setupPlayer(e,token,autoplay);return}el('route-card').addEventListener('toggle',rememberRouteDay,true);el('search').oninput=ev=>{query=ev.target.value;el('entries').innerHTML=list()};el('refreshTracks').onclick=async()=>{await loadTracks();render()};el('saveAll').onclick=async()=>{const b=el('saveAll');b.disabled=true;let done=0,failed=0;for(const s of tracks){try{await getAudio(BY[s],true);done++}catch{failed++}if(token!==generation)return;el('offlineStatus').textContent=`Saved ${done} of ${tracks.size} · ${failed} failed`;}if(token===generation){el('entries').innerHTML=list();el('offlineStatus').textContent=`${done} saved; ${failed} failed. Test in airplane mode before departure.`;b.disabled=false}}}
+let homeScrollY = 0;
+
+function render(){
+  if (el('route-card')) homeScrollY = window.scrollY;
+  clearAudio();
+  const token = ++generation, e = current(), autoplay = requestedAutoplay;
+  requestedAutoplay = false;
+  el('main').innerHTML = e ? article(e) : home();
+  window.scrollTo(0, e ? 0 : homeScrollY);
+  if (e) {
+    setupPlayer(e, token, autoplay);
+    return;
+  }
+
+  el('route-card').addEventListener('toggle', rememberRouteDay, true);
+  el('search').oninput = event => {
+    query = event.target.value;
+    el('entries').innerHTML = list();
+  };
+  el('refreshTracks').onclick = async () => {
+    await loadTracks();
+    render();
+  };
+  el('saveAll').onclick = async () => {
+    const button = el('saveAll');
+    button.disabled = true;
+    let done = 0, failed = 0;
+    for (const slug of tracks) {
+      try {
+        await getAudio(BY[slug], true);
+        done++;
+      } catch {
+        failed++;
+      }
+      if (token !== generation) return;
+      el('offlineStatus').textContent = `Saved ${done} of ${tracks.size} · ${failed} failed`;
+    }
+    el('entries').innerHTML = list();
+    el('offlineStatus').textContent = `${done} saved; ${failed} failed. Test in airplane mode before departure.`;
+    button.disabled = false;
+  };
+}
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 window.addEventListener('hashchange',render);window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvent=e;el('install').hidden=false});el('install').onclick=async()=>{if(installEvent){await installEvent.prompt();await installEvent.userChoice;installEvent=null;el('install').hidden=true}};window.addEventListener('appinstalled',()=>el('install').hidden=true);
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(console.warn);render();loadTracks().then(()=>render());
 </script></body></html>
